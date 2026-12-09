@@ -1,0 +1,23 @@
+{
+  "row_count": 7,
+  "column_count": 5,
+  "missing_values": {
+    "reading_id": 0,
+    "sensor_id": 0,
+    "temperature_c": 0,
+    "humidity_pct": 1,
+    "status": 0
+  },
+  "duplicate_rows": 0,
+  "invalid_temperature_count": 1,
+  "invalid_humidity_count": 1,
+  "completeness_percent": 97.14,
+  "invalid_reading_ids": {
+    "temperature": [
+      5
+    ],
+    "humidity": [
+      6
+    ]
+  }
+}

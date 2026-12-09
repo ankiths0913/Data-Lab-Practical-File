@@ -1,0 +1,5 @@
+reading_id,sensor_id,temperature_c,humidity_pct,status
+1,S01,24.5,55.0,active
+2,S01,25.1,60.0,active
+3,S02,23.8,58.0,active
+7,S04,22.0,57.0,active
