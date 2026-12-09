@@ -1,0 +1,6 @@
+order_id,customer_name,city,category,amount,order_date
+2001,Aarav Sharma,Mumbai,Electronics,60000.00,2026-04-01
+2002,Diya Patel,Pune,Accessories,2500.00,2026-04-02
+2003,Kabir Singh,Delhi,Electronics,15000.00,2026-04-05
+2004,Meera Nair,Bengaluru,Accessories,800.00,2026-04-08
+2005,Aarav Sharma,Mumbai,Electronics,30000.00,2026-04-12
