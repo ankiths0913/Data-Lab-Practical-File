@@ -1,0 +1,7 @@
+student_id,name,department,age,fees,fees_per_year
+1,Aarav Sharma,Computer Science,20,50000.0,12500.0
+2,Diya Patel,Information Technology,21,48000.0,12000.0
+3,Kabir Singh,Computer Science,22,50000.0,12500.0
+4,Meera Nair,Data Science,22,50000.0,12500.0
+5,Meera Nair,Data Science,22,52000.0,13000.0
+6,Rohan Das,Mechanical Engineering,23,45000.0,11250.0
